@@ -1,0 +1,11 @@
+.venv/
+data/
+weights/
+*.pt
+outputs/raw_predictions/
+outputs/examples/
+outputs/predictions/
+__pycache__/
+*.pyc
+.DS_Store
+

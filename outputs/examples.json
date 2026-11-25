@@ -1,0 +1,75 @@
+{
+  "examples": [
+    {
+      "model": "yolo26s-seg",
+      "image_id": "247917",
+      "ground_truth": "10",
+      "predicted": "10",
+      "error": "0",
+      "latency_ms": "270.11",
+      "file_name": "000000247917.jpg",
+      "split": "test",
+      "stratum": "4+",
+      "person_count": "10",
+      "coco_url": "http://images.cocodataset.org/val2017/000000247917.jpg",
+      "flickr_url": "http://farm9.staticflickr.com/8164/7205570594_5aba222a6f_z.jpg",
+      "license_id": "4",
+      "kind": "Berhasil"
+    },
+    {
+      "model": "yolo26s-seg",
+      "image_id": "153229",
+      "ground_truth": "7",
+      "predicted": "7",
+      "error": "0",
+      "latency_ms": "196.99",
+      "file_name": "000000153229.jpg",
+      "split": "test",
+      "stratum": "4+",
+      "person_count": "7",
+      "coco_url": "http://images.cocodataset.org/val2017/000000153229.jpg",
+      "flickr_url": "http://farm3.staticflickr.com/2498/4015454078_09a71cb072_z.jpg",
+      "license_id": "4",
+      "kind": "Berhasil"
+    },
+    {
+      "model": "yolo26s-seg",
+      "image_id": "137294",
+      "ground_truth": "2",
+      "predicted": "4",
+      "error": "2",
+      "latency_ms": "180.88",
+      "file_name": "000000137294.jpg",
+      "split": "test",
+      "stratum": "2-3",
+      "person_count": "2",
+      "coco_url": "http://images.cocodataset.org/val2017/000000137294.jpg",
+      "flickr_url": "http://farm8.staticflickr.com/7415/9848404106_3942d89008_z.jpg",
+      "license_id": "4",
+      "kind": "Gagal"
+    },
+    {
+      "model": "yolo26s-seg",
+      "image_id": "274460",
+      "ground_truth": "13",
+      "predicted": "15",
+      "error": "2",
+      "latency_ms": "196.9",
+      "file_name": "000000274460.jpg",
+      "split": "test",
+      "stratum": "4+",
+      "person_count": "13",
+      "coco_url": "http://images.cocodataset.org/val2017/000000274460.jpg",
+      "flickr_url": "http://farm7.staticflickr.com/6236/6267475434_0c28897158_z.jpg",
+      "license_id": "4",
+      "kind": "Gagal"
+    }
+  ],
+  "external": {
+    "image_id": 872,
+    "ground_truth": 2,
+    "predicted": 1,
+    "flickr_url": "http://farm9.staticflickr.com/8447/7805810128_605424213d_z.jpg",
+    "license_id": 4
+  }
+}
