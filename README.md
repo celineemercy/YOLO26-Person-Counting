@@ -48,11 +48,13 @@ The predeclared decision rule chooses `n` when its MAE is within 0.25 person/ima
 
 ## Deliverables
 
-- `report/YOLO26_Person_Counting_2410101043.pdf`: 5–8 page Indonesian report.
+- `report/YOLO26_Person_Counting_2410101043.pdf`: eight-page Indonesian report in Times New Roman, with methods, results, error analysis, and supporting links.
 - `demo/YOLO26_Person_Counting_2410101043.mp4`: 2–3 minute captioned demonstration.
 - `src/`: dataset preparation, inference, evaluation, and artifact generation.
 
 The demo and report show two accurate examples, two errors, and a photo outside the selected 200-image experiment. They are intended to communicate model behavior, not to redefine the quantitative test set.
+
+The [Google Drive supporting folder](https://drive.google.com/drive/folders/1BEr1t7GYK-sce54F5MpXO_BcFCeazdsL?usp=drive_link) also contains the report, code, results, and demo under its `YOLO` subfolder. The public GitHub repository is the canonical code copy.
 
 ## Sources and licensing
 
